@@ -125,6 +125,7 @@
 - Chigo air conditioner
 - Chiltrix CX50 and CX35
 - Confortotal CICON242 mini split air conditioner
+- Cooper&Hunter CH-HP5.0UIMPRK air to water heat pump
 - Cooper&Hunter Nordic Evo Ng
 - Costway portable air conditioner models with and without heating
 - Daewoo Dhome OL-A011 air conditioner (DA9KWE)
